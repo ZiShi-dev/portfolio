@@ -1,7 +1,7 @@
 {
   "menu": {
     "accueil": "Accueil",
-    "projets": "Projets",
+    "catalogue": "Catalogue · Offres",
     "competences": "Compétences",
     "cv": "CV",
     "contact": "Contact"
@@ -16,16 +16,65 @@
     "hello": "Bonjour,",
     "iam": "Je suis Vignes Ibrahim",
     "job": "développeur web",
-    "description": "Passionné par le développement d'applications web modernes et créatives. En tant que développeur web, je maîtrise à la fois les technologies front-end et back-end pour créer des expériences utilisateur complètes et performantes."
+    "description": "Passionné par le développement d'applications web modernes et créatives. En tant que développeur web, je maîtrise à la fois les technologies front-end et back-end pour créer des expériences utilisateur complètes et performantes.",
+    "services_title": "Services proposés",
+    "services_hint": "Un aperçu des offres — sans galerie de projets ici.",
+    "see_catalogue": "Voir le catalogue"
   },
-  "projects": {
-    "title": "Mes Projets",
-    "static": "Sites Statiques",
-    "fullstack": "Front + Backend",
-    "see_code": "Voir le code",
-    "private_code": "Code privé",
-    "see_site": "Voir le site",
-    "technologies": "Technologies"
+  "catalogue": {
+    "title": "Catalogue · Offres",
+    "subtitle": "Services proposés",
+    "intro": "Découvrez les prestations que je propose. Les réalisations et aperçus de projets sont disponibles uniquement sur chaque page détail.",
+    "see_offer": "Voir l'offre",
+    "back": "Retour au catalogue",
+    "includes": "Ce que comprend l'offre",
+    "related_projects": "Exemples de réalisations",
+    "related_hint": "Liens vers les projets concernés. Les images ci-dessous sont des aperçus générés depuis l'URL live de chaque projet.",
+    "no_projects": "Aucun exemple public pour cette offre pour le moment.",
+    "visit_project": "Voir le projet",
+    "cta_contact": "Discuter de ce besoin",
+    "services": {
+      "vitrine": {
+        "title": "Site vitrine",
+        "short": "Un site clair et professionnel pour présenter votre activité.",
+        "description": "Conception et développement d'un site vitrine responsive, rapide et optimisé pour présenter votre marque, vos services et vos coordonnées.",
+        "features": {
+          "responsive": "Design responsive (mobile, tablette, desktop)",
+          "seo": "Bases SEO et structure claire",
+          "perf": "Performance et temps de chargement soignés"
+        }
+      },
+      "app": {
+        "title": "Application web",
+        "short": "Front + backend pour des outils métier et espaces connectés.",
+        "description": "Développement d'applications web complètes : interfaces React, API, authentification et bases de données selon vos besoins.",
+        "features": {
+          "fullstack": "Architecture front + backend",
+          "api": "API et intégrations",
+          "auth": "Authentification et espaces utilisateurs"
+        }
+      },
+      "react": {
+        "title": "Interfaces React",
+        "short": "UI modernes, fluides et adaptées à votre produit.",
+        "description": "Création d'interfaces React soignées : composants réutilisables, animations légères et expérience utilisateur claire.",
+        "features": {
+          "ui": "Composants UI modernes",
+          "anim": "Micro-interactions et motion",
+          "access": "Accessibilité et lisibilité"
+        }
+      },
+      "maintenance": {
+        "title": "Maintenance & évolution",
+        "short": "Corrections, mises à jour et évolutions de votre site existant.",
+        "description": "Suivi technique, corrections de bugs, mises à jour et ajouts de fonctionnalités sur un site ou une application déjà en ligne.",
+        "features": {
+          "fix": "Corrections et stabilisation",
+          "bugfix": "Diagnostic et résolution de bugs",
+          "evol": "Évolutions fonctionnelles"
+        }
+      }
+    }
   },
   "skills": {
     "title": "Mes Compétences",
@@ -52,4 +101,4 @@
     "error": "Une erreur est survenue lors de l'envoi. Veuillez réessayer.",
     "reply_email": "Email pour répondre"
   }
-} 
+}
