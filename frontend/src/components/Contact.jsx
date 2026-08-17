@@ -47,7 +47,7 @@ export default function Contact() {
       form.current,
       import.meta.env.VITE_EMAILJS_PUBLIC_KEY
     )
-    .then((result) => {
+    .then(() => {
       toast.success(t('contact.success'), {
         autoClose: 5000,
         hideProgressBar: false,

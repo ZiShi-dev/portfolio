@@ -1,19 +1,27 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useTranslation } from 'react-i18next';
+import { useLocation, useNavigate } from 'react-router-dom';
 import { FaGlobe, FaHome, FaLaptopCode, FaRegListAlt, FaFileAlt, FaComments } from 'react-icons/fa';
 import imagePort from '../../public/icon/imagePort.jpg';
 
-const Banner = ({ name, title }) => {
+const Banner = () => {
   const [activePage, setActivePage] = useState('accueil');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const { t, i18n } = useTranslation();
   const [showLangMenu, setShowLangMenu] = useState(false);
   const langMenuRef = useRef();
+  const location = useLocation();
+  const navigate = useNavigate();
+  const isDetailPage = location.pathname.startsWith('/offres/');
 
   useEffect(() => {
+    if (isDetailPage) {
+      setActivePage('catalogue');
+      return undefined;
+    }
     const handleScroll = () => {
       if (mobileMenuOpen) return;
-      const sections = ['accueil', 'projets', 'competences', 'cv', 'contact'];
+      const sections = ['accueil', 'catalogue', 'competences', 'cv', 'contact'];
       for (const section of sections) {
         const element = document.getElementById(section);
         if (element) {
@@ -30,7 +38,7 @@ const Banner = ({ name, title }) => {
     return () => {
       window.removeEventListener('scroll', handleScroll);
     };
-  }, [mobileMenuOpen]);
+  }, [mobileMenuOpen, isDetailPage]);
 
   // Fermer le menu langue si on clique ailleurs
   useEffect(() => {
@@ -47,10 +55,15 @@ const Banner = ({ name, title }) => {
   const handleNavLinkClick = (id) => {
     setActivePage(id);
     setMobileMenuOpen(false);
-    // Trouver l'élément cible
+
+    if (isDetailPage || location.pathname !== '/') {
+      navigate(`/#${id}`);
+      return;
+    }
+
     const el = document.getElementById(id);
     if (el) {
-      const yOffset = -80; // Ajuster cette valeur si nécessaire
+      const yOffset = -80;
       const y = el.getBoundingClientRect().top + window.pageYOffset + yOffset;
       window.scrollTo({ top: y, behavior: 'smooth' });
     }
@@ -98,7 +111,7 @@ const Banner = ({ name, title }) => {
 
   const navItems = [
     { id: 'accueil', icon: <FaHome className="text-yellow-400" />, label: t('menu.accueil'), href: '#accueil' },
-    { id: 'projets', icon: <FaLaptopCode className="text-yellow-400" />, label: t('menu.projets'), href: '#projets' },
+    { id: 'catalogue', icon: <FaLaptopCode className="text-yellow-400" />, label: t('menu.catalogue'), href: '#catalogue' },
     { id: 'competences', icon: <FaRegListAlt className="text-yellow-400" />, label: t('menu.competences'), href: '#competences' },
     { id: 'cv', icon: <FaFileAlt className="text-yellow-400" />, label: t('menu.cv'), href: '#cv' },
     { id: 'contact', icon: <FaComments className="text-yellow-400" />, label: t('menu.contact'), href: '#contact' },

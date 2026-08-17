@@ -1,7 +1,7 @@
 {
   "menu": {
     "accueil": "Home",
-    "projets": "Projects",
+    "catalogue": "Catalogue · Offers",
     "competences": "Skills",
     "cv": "Resume",
     "contact": "Contact"
@@ -16,16 +16,65 @@
     "hello": "Hello,",
     "iam": "I am Vignes Ibrahim",
     "job": "web developer",
-    "description": "Passionate about developing modern and creative web applications. As a Web developer, I master both front-end and back-end technologies to create complete and high-performance user experiences."
+    "description": "Passionate about developing modern and creative web applications. As a Web developer, I master both front-end and back-end technologies to create complete and high-performance user experiences.",
+    "services_title": "Services offered",
+    "services_hint": "A quick look at the offers — no project gallery here.",
+    "see_catalogue": "Browse the catalogue"
   },
-  "projects": {
-    "title": "My Projects",
-    "static": "Static Sites",
-    "fullstack": "Front + Backend",
-    "see_code": "See code",
-    "private_code": "Private code",
-    "see_site": "See site",
-    "technologies": "Technologies"
+  "catalogue": {
+    "title": "Catalogue · Offers",
+    "subtitle": "Services offered",
+    "intro": "Explore the services I provide. Project previews and links are only available on each offer’s detail page.",
+    "see_offer": "View offer",
+    "back": "Back to catalogue",
+    "includes": "What’s included",
+    "related_projects": "Example projects",
+    "related_hint": "Links to related projects. Images below are live previews generated from each project’s URL.",
+    "no_projects": "No public examples for this offer yet.",
+    "visit_project": "Visit project",
+    "cta_contact": "Talk about this need",
+    "services": {
+      "vitrine": {
+        "title": "Brochure website",
+        "short": "A clear, professional site to present your activity.",
+        "description": "Design and development of a responsive, fast brochure site to present your brand, services and contact details.",
+        "features": {
+          "responsive": "Responsive design (mobile, tablet, desktop)",
+          "seo": "SEO basics and clear structure",
+          "perf": "Performance and load time care"
+        }
+      },
+      "app": {
+        "title": "Web application",
+        "short": "Front + backend for business tools and logged-in spaces.",
+        "description": "Full web app development: React interfaces, APIs, authentication and databases tailored to your needs.",
+        "features": {
+          "fullstack": "Front + backend architecture",
+          "api": "APIs and integrations",
+          "auth": "Authentication and user spaces"
+        }
+      },
+      "react": {
+        "title": "React interfaces",
+        "short": "Modern, fluid UIs tailored to your product.",
+        "description": "Polished React interfaces: reusable components, light motion and a clear user experience.",
+        "features": {
+          "ui": "Modern UI components",
+          "anim": "Micro-interactions and motion",
+          "access": "Accessibility and readability"
+        }
+      },
+      "maintenance": {
+        "title": "Maintenance & evolution",
+        "short": "Fixes, updates and improvements for your existing site.",
+        "description": "Technical follow-up, bug fixes, updates and new features for a site or app already live.",
+        "features": {
+          "fix": "Fixes and stabilization",
+          "bugfix": "Bug diagnosis and resolution",
+          "evol": "Feature evolutions"
+        }
+      }
+    }
   },
   "skills": {
     "title": "My Skills",
@@ -52,4 +101,4 @@
     "error": "An error occurred while sending. Please try again.",
     "reply_email": "Reply email"
   }
-} 
+}
